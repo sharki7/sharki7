@@ -1,1 +1,20 @@
-123 test
+Phase 1: Foundations (months 0-3)
+
+Learn the language: governance, risk, compliance, policies vs standards vs controls, risk registers, and the three lines of defence.
+Get the big picture of the frameworks: ISO 27001, NIST CSF, SOC 2, GDPR, HIPAA and PCI DSS.
+Certify: ISC2 Certified in Cybersecurity (free to start) or CompTIA Security+.
+Practice: write a one-page security policy and a small risk register for a fictional company.
+
+Phase 2: Audit and framework skills (months 3-6)
+
+Go deep on ISO 27001: start with Foundation, then aim for Lead Implementer or Lead Auditor.
+Learn how audits work: control walkthroughs, evidence collection, gap assessments, and the Statement of Applicability.
+Add one platform skill: Microsoft Security basics (SC-900, then SC-401), plus an overview of ServiceNow GRC or Archer concepts.
+Practice: run a mock gap assessment against ISO 27001 Annex A and publish it on GitHub, with no confidential data.
+
+Phase 3: Experience and positioning (months 6-12)
+
+Take an entry door: IT service desk or infrastructure roles with audit coordination, compliance analyst, third-party risk analyst, or junior GRC.
+Show your work: a GitHub portfolio, a LinkedIn profile written around outcomes, and a short write-up of each project.
+Build relationships: find a mentor, join local security and ISACA chapters, and ask auditors about their day.
+Then specialise: audit, third-party risk, cloud compliance, or privacy.
